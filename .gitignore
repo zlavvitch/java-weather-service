@@ -1,0 +1,16 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Environment variables
+.env
+.env.*
+
+# MacOS
+.DS_Store
+
+# VS Code
+.vscode/
